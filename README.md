@@ -25,5 +25,5 @@ Before installing, update the `App.config` file with your desired paths:
   <add key="DestinationFolder" value="C:\Monitoring\Destination" />
   <add key="LogFolder" value="C:\Monitoring\Logs" />
 </appSettings>Visual representation of the tree in the console.
-
+```
 > **Note**: This project is configured to run in **Console Mode** by default to allow immediate testing and debugging. To deploy as a formal service, use the provided Setup Project.
